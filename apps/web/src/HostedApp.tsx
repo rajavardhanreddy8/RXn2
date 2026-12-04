@@ -18,10 +18,10 @@ export default function HostedApp() {
         <p>Open RXN2’s review queue and source-linked assessments using an authorized Google Cloud account.</p>
         <p><a href="https://console.cloud.google.com/run/detail/asia-south1/rxn2-evidence-viewer/metrics?project=rxn2-pilot-raja-2026">Open the viewer service in Google Cloud</a></p>
         <details>
-          <summary>Open the authenticated viewer from your computer</summary>
-          <p>Run this command using your authorized Google Cloud CLI account, then open the local viewer.</p>
+          <summary>Open the authenticated viewer in your browser</summary>
+          <p>Open Google Cloud Shell with your authorized account and run this command.</p>
           <pre><code>gcloud run services proxy rxn2-evidence-viewer --project rxn2-pilot-raja-2026 --region asia-south1 --port 8080</code></pre>
-          <p><a href="http://localhost:8080/">Open local private viewer</a></p>
+          <p>In Cloud Shell, select Web Preview and open port 8080.</p><p><a href="https://shell.cloud.google.com/?show=terminal&amp;project=rxn2-pilot-raja-2026">Open Google Cloud Shell</a></p>
         </details>
       </section>
       <section className="methods" id="principles"><span className="kicker">How to interpret it</span><h2>Evidence first. Chemistry review second.</h2><div className="method-grid"><article><span>01</span><h3>Source linked</h3><p>Every displayed relationship is derived from the curated catalogue, patent candidate index, or extracted evidence span.</p></article><article><span>02</span><h3>Provisional by default</h3><p>Unreviewed relationships remain visible for research, but they are never shown as accepted manufacturing instructions.</p></article><article><span>03</span><h3>Explore structure</h3><p>Select a compound to inspect its RDKit-derived atom-and-bond representation and connected evidence.</p></article></div></section>
